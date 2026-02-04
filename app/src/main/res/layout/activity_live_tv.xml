@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+
+    android:orientation="horizontal"
+
+    android:layout_width="match_parent"
+
+    android:layout_height="match_parent">
+
+
+
+    <!-- PANEL IZQUIERDO -->
+
+    <LinearLayout
+
+        android:id="@+id/layoutList"
+
+        android:layout_width="0dp"
+
+        android:layout_height="match_parent"
+
+        android:layout_weight="1"
+
+        android:orientation="vertical"
+
+        android:background="#333333">
+
+
+
+        <!-- BUSCADOR -->
+
+        <androidx.appcompat.widget.SearchView
+
+            android:id="@+id/searchView"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+
+            android:queryHint="Buscar canal"
+
+            android:iconifiedByDefault="false" />
+
+
+
+        <!-- LISTA DE CANALES -->
+
+        <androidx.recyclerview.widget.RecyclerView
+
+            android:id="@+id/rvChannels"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="0dp"
+
+            android:layout_weight="1" />
+
+    </LinearLayout>
+
+
+
+    <!-- PANEL DERECHO: PLAYER -->
+
+    <FrameLayout
+
+        android:layout_width="0dp"
+
+        android:layout_height="match_parent"
+
+        android:layout_weight="2">
+
+
+
+        <com.google.android.exoplayer2.ui.PlayerView
+
+            android:id="@+id/playerView"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="match_parent"
+            app:use_controller="true">
+
+            <ImageButton
+                android:id="@+id/btnFullscreen"
+                android:layout_width="27dp"
+                android:layout_height="24dp"
+                android:layout_gravity="center_vertical|end"
+                android:layout_marginTop="125dp"
+                android:layout_marginEnd="10dp"
+                android:background="@android:color/transparent"
+                android:contentDescription="Pantalla completa"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_fullscreen" />
+        </com.google.android.exoplayer2.ui.PlayerView>
+
+
+
+        <ImageButton
+
+            android:id="@+id/btnFavorite"
+
+            android:layout_width="40dp"
+
+            android:layout_height="40dp"
+
+            android:layout_gravity="top|end"
+
+            android:layout_margin="12dp"
+
+            android:background="@android:color/transparent"
+
+            android:src="@drawable/selector_favorito"
+
+            android:scaleType="centerInside"
+
+            android:contentDescription="Favorito" />
+
+
+    </FrameLayout>
+
+
+
+
+
+
+
+
+
+
+
+</LinearLayout>

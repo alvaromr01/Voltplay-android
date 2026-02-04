@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:background="#1A1A1A">
+
+    <!-- FILA SUPERIOR: Logo + Nombre de usuario -->
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="40dp"
+        android:layout_marginTop="16dp">
+
+        <ImageView
+            android:id="@+id/logoImage"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:src="@drawable/logo_voltplay"
+            android:contentDescription="Logo VoltPlay"
+            android:layout_marginEnd="16dp"/>
+
+        <TextView
+            android:id="@+id/tvUsername"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="¡Bienvenido, Usuario!"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold"/>
+    </LinearLayout>
+
+    <!-- FILA DE BOTONES DEL MENÚ -->
+    <LinearLayout
+        android:layout_width="524dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="48dp"
+        android:gravity="center"
+        android:orientation="horizontal"> <!-- Subimos la fila para dejar más espacio abajo -->
+
+        <Button
+            android:id="@+id/btnTvEnVivo"
+            android:layout_width="108dp"
+            android:layout_height="80dp"
+            android:layout_margin="8dp"
+            android:backgroundTint="#FF0000"
+            android:text="TV EN VIVO"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/btnPeliculas"
+            android:layout_width="wrap_content"
+            android:layout_height="80dp"
+            android:layout_margin="8dp"
+            android:backgroundTint="#FF0000"
+            android:text="PELICULAS"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/btnSeries"
+            android:layout_width="wrap_content"
+            android:layout_height="80dp"
+            android:layout_margin="8dp"
+            android:backgroundTint="#FF0000"
+            android:text="SERIES"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/btnAjustes"
+            android:layout_width="wrap_content"
+            android:layout_height="80dp"
+            android:layout_margin="8dp"
+            android:backgroundTint="#FF0000"
+            android:text="AJUSTES"
+            android:textColor="#FFFFFF" />
+    </LinearLayout>
+
+    <!-- BOTÓN CERRAR SESIÓN -->
+    <Button
+        android:id="@+id/btnLogout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#FFFFFF"
+        android:text="CERRAR SESIÓN"
+        android:textColor="#FF0000"
+        android:textStyle="bold" />
+
+</LinearLayout>
