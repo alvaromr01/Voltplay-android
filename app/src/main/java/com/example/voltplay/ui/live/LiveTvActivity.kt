@@ -24,6 +24,8 @@ import android.os.Handler
 import android.os.Looper
 import com.example.voltplay.data.preferences.FavoritesManager
 import com.example.voltplay.data.repository.ChannelsRepositorySingleton
+import android.view.WindowManager
+
 
 
 class LiveTvActivity : AppCompatActivity() {
@@ -143,6 +145,8 @@ class LiveTvActivity : AppCompatActivity() {
     }
 
     private fun playChannel(channel: LiveChannel) {
+        // Evitar que la pantalla se apague mientras se reproduce
+        window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
         currentChannel = channel
 
         if (favoriteChannels.contains(channel.stream_id)) {
@@ -215,5 +219,8 @@ class LiveTvActivity : AppCompatActivity() {
     override fun onDestroy() {
         super.onDestroy()
         player?.release()
+
+        // Permitir que la pantalla se apague otra vez
+        window.clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
     }
 }
